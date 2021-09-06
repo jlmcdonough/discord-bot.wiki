@@ -2,3 +2,8 @@ Welcome to the discord-bot wiki! This bot was my first real personal project tha
 
 ### Usage
 The ~ (tilde) key is used to preface each command. The bot looks for this key before processing the following text
+
+### Contents
+* [Casino](https://github.com/jlmcdonough/discord-bot/wiki/Casino)
+* [Games](https://github.com/jlmcdonough/discord-bot/wiki/Games)
+* [Music](https://github.com/jlmcdonough/discord-bot/wiki/Music)
